@@ -2,6 +2,10 @@
 
 Nelson Escalante - 22046
 
+<a href="https://glama.ai/mcp/servers/@EscasanN/MCP_Pokemon">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@EscasanN/MCP_Pokemon/badge" alt="Pokémon Server MCP server" />
+</a>
+
 # Descripcion
 
 Servidor MCP que consulta PokeAPI.
